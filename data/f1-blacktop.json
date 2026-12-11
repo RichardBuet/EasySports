@@ -17,7 +17,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "0026cb48-9f6a-4c62-bbf4-4560476e39cc",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-12-10T09:30:00.000Z",
+          "endTime": "2027-12-10T10:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "a1ad0aad-a30b-4385-b677-2940834434d5",
+          "name": "Sprint Q",
+          "type": "sprint_qualifying",
+          "startTime": "2027-12-10T13:30:00.000Z",
+          "endTime": "2027-12-10T14:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "743153b3-734f-4d9b-88c4-d0df744f9f5a",
+          "name": "Sprint",
+          "type": "sprint",
+          "startTime": "2027-12-11T10:00:00.000Z",
+          "endTime": "2027-12-11T10:44:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "5ba10838-0f5d-4bad-9c0f-95ea21fb9236",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-12-11T14:00:00.000Z",
+          "endTime": "2027-12-11T15:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "27f7cced-1f4a-4944-b191-a433c7d6a83a",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-12-12T13:00:00.000Z",
+          "endTime": "2027-12-12T15:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "23b06004-9299-4dfc-9e34-45ff389e6f9f",
@@ -36,7 +77,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "8aa888a8-69ff-47da-8909-a14655fe09f8",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-12-03T13:30:00.000Z",
+          "endTime": "2027-12-03T14:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "bff4b86d-d69e-454f-b171-047e509c46c7",
+          "name": "Sprint Q",
+          "type": "sprint_qualifying",
+          "startTime": "2027-12-03T17:30:00.000Z",
+          "endTime": "2027-12-03T18:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "612b0724-542e-4058-9589-91a58df7ca50",
+          "name": "Sprint",
+          "type": "sprint",
+          "startTime": "2027-12-04T14:00:00.000Z",
+          "endTime": "2027-12-04T14:44:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "6420cf50-bfd3-422f-baa2-c900c61bf642",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-12-04T18:00:00.000Z",
+          "endTime": "2027-12-04T19:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "a49febe5-6e7b-41dd-8e73-484fbd30da56",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-12-05T16:00:00.000Z",
+          "endTime": "2027-12-05T18:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "b1c4d476-4cf2-4189-81f7-12aeca9e9301",
@@ -55,7 +137,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "fa964c43-e056-43d2-860a-dea00e00b189",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-11-19T00:30:00.000Z",
+          "endTime": "2027-11-19T01:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "10beb75b-98b1-48b4-a6c7-c92f9d2ad714",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-11-19T04:00:00.000Z",
+          "endTime": "2027-11-19T05:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "6bc0573f-c223-412b-a007-0ef19b7778f6",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-11-20T00:30:00.000Z",
+          "endTime": "2027-11-20T01:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "d598cf39-e5b3-4203-b518-11c789d3e484",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-11-20T04:00:00.000Z",
+          "endTime": "2027-11-20T05:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "0aa980ad-d1d8-4f61-8613-ee02d465b40a",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-11-21T04:00:00.000Z",
+          "endTime": "2027-11-21T06:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "bdca954e-bcf4-48ea-a1af-2fff4167d466",
@@ -74,7 +197,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "a4aa8b55-6b3f-46b0-a50c-f459fc5ca0b5",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-11-05T14:30:00.000Z",
+          "endTime": "2027-11-05T15:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "e159d902-dca7-4316-b39b-6329a3d302d3",
+          "name": "Sprint Q",
+          "type": "sprint_qualifying",
+          "startTime": "2027-11-05T18:30:00.000Z",
+          "endTime": "2027-11-05T19:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "bf6eed0f-1c50-4c9b-ab15-72c9b7844e0c",
+          "name": "Sprint",
+          "type": "sprint",
+          "startTime": "2027-11-06T14:00:00.000Z",
+          "endTime": "2027-11-06T14:44:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "a4666f57-8704-4bb1-8736-a5eb41f442dd",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-11-06T18:00:00.000Z",
+          "endTime": "2027-11-06T19:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "cab884ca-c7f4-40c2-a9bd-2eb5012d7b15",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-11-07T17:00:00.000Z",
+          "endTime": "2027-11-07T19:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "9735c3b6-9cb3-4900-9d1e-1b4dd8367669",
@@ -93,7 +257,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "479e0d1f-48a1-4858-8110-40305a43665b",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-10-29T17:30:00.000Z",
+          "endTime": "2027-10-29T18:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "afb184b7-c72b-4ce5-99d9-14c42c72b723",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-10-29T21:00:00.000Z",
+          "endTime": "2027-10-29T21:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "03aa0111-76ba-4d32-968a-b1c247ed9fe5",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-10-30T17:30:00.000Z",
+          "endTime": "2027-10-30T18:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "36a78b9f-33dd-4cf8-bdb6-1e05f75803fa",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-10-30T21:00:00.000Z",
+          "endTime": "2027-10-30T22:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "8477d556-e9bc-4d33-9bea-5de4ae365c5b",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-10-31T20:00:00.000Z",
+          "endTime": "2027-10-31T22:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "423a160e-93e7-43b0-91eb-6183c4719431",
@@ -112,7 +317,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "f4c9439e-da0a-4649-a5b8-73516928f528",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-10-22T17:30:00.000Z",
+          "endTime": "2027-10-22T18:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "16b5c1bb-405b-4546-9801-f45f9567050f",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-10-22T21:00:00.000Z",
+          "endTime": "2027-10-22T22:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "98d5f4b5-3229-4396-b705-530c415f10ca",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-10-23T17:30:00.000Z",
+          "endTime": "2027-10-23T18:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "6a8a8d49-3a89-4c7a-a9a6-5dfe9958f772",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-10-23T21:00:00.000Z",
+          "endTime": "2027-10-23T22:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "ceafe7dd-32bc-49fb-9657-ca3f57db0734",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-10-24T20:00:00.000Z",
+          "endTime": "2027-10-24T22:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "cedf10f2-3794-4d3a-9ea7-03ca0d4cef03",
@@ -131,7 +377,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "c0de7bc7-0ba1-4684-a11d-ad6bc439a60e",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-10-08T09:30:00.000Z",
+          "endTime": "2027-10-08T10:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "dd1ea389-87f3-42db-a39a-61233c9f5378",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-10-08T13:00:00.000Z",
+          "endTime": "2027-10-08T14:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "70b85705-c5c0-4a34-bb49-b20992963247",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-10-09T09:30:00.000Z",
+          "endTime": "2027-10-09T10:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "e65531b8-9036-419c-ae13-ab988150bead",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-10-09T13:00:00.000Z",
+          "endTime": "2027-10-09T14:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "014b39ed-1dd5-4c2b-af8c-c48ac91c3f05",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-10-10T12:00:00.000Z",
+          "endTime": "2027-10-10T14:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "c7a21e21-e61a-494b-bc5f-b2e2eb371024",
@@ -150,7 +437,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "9fb961a3-03c6-4f8b-8d32-25cec23ef23c",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-10-01T10:30:00.000Z",
+          "endTime": "2027-10-01T11:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "66483f9b-b9a8-418b-8d27-99736a957848",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-10-01T14:00:00.000Z",
+          "endTime": "2027-10-01T15:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "f4509124-f3a4-44bb-b81e-c5afcfc4af43",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-10-02T09:30:00.000Z",
+          "endTime": "2027-10-02T10:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "e4963687-0245-4ac4-92be-65e8dcd6eb06",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-10-02T13:00:00.000Z",
+          "endTime": "2027-10-02T14:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "2a9e47a1-d117-46b3-9575-fed7436627d8",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-10-03T12:00:00.000Z",
+          "endTime": "2027-10-03T14:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "2a2e8fca-9533-4753-8f2f-cad9684ebf8d",
@@ -169,7 +497,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "9b5de890-30e5-410d-9afc-2b53144aed23",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-09-24T08:30:00.000Z",
+          "endTime": "2027-09-24T09:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "fbe0500d-6b94-41d8-b395-ecb90e363d87",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-09-24T12:00:00.000Z",
+          "endTime": "2027-09-24T13:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "fdd449b2-f606-4948-8706-a075fb1ae806",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-09-25T08:30:00.000Z",
+          "endTime": "2027-09-25T09:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "6682fde4-7f8a-4f29-a213-89ee5ed14098",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-09-25T12:00:00.000Z",
+          "endTime": "2027-09-25T13:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "9f849656-0142-4e59-b435-b302af54c0ea",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-09-26T11:00:00.000Z",
+          "endTime": "2027-09-26T13:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "f24848c6-9291-4da9-92dc-0c3318d2488c",
@@ -188,7 +557,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "d0d40305-17d9-4782-b364-dc6e7cae297f",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-09-10T11:30:00.000Z",
+          "endTime": "2027-09-10T12:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "c57968ae-d919-42ef-8e50-e1285de916d3",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-09-10T15:00:00.000Z",
+          "endTime": "2027-09-10T16:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "7c8097ed-be00-4043-91f5-f6c6ff1ec7e5",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-09-11T10:30:00.000Z",
+          "endTime": "2027-09-11T11:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "c13833f2-8466-43ff-8444-baee2aa28338",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-09-11T14:00:00.000Z",
+          "endTime": "2027-09-11T15:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "cd80b078-ebee-4be1-84b8-82c1896a7d9c",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-09-12T13:00:00.000Z",
+          "endTime": "2027-09-12T15:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "5fecb60b-e760-47be-98c6-ccf96e32cc38",
@@ -207,7 +617,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "c1def724-4a22-4dd8-81f1-c363d681e4bf",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-09-03T10:30:00.000Z",
+          "endTime": "2027-09-03T11:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "58413e89-b5a3-4e5b-942b-45f06130016a",
+          "name": "Sprint Q",
+          "type": "sprint_qualifying",
+          "startTime": "2027-09-03T14:30:00.000Z",
+          "endTime": "2027-09-03T15:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "110e6ecb-9464-43b5-8bcf-4e8805406049",
+          "name": "Sprint",
+          "type": "sprint",
+          "startTime": "2027-09-04T10:00:00.000Z",
+          "endTime": "2027-09-04T10:44:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "e540f1ab-d2df-43d3-b3e9-3898e9fe910d",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-09-04T14:00:00.000Z",
+          "endTime": "2027-09-04T15:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "bad35f58-0a9a-4b13-b86f-3ef6ec2d702f",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-09-05T13:00:00.000Z",
+          "endTime": "2027-09-05T15:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "306523b6-4c0c-4bfa-a160-2a8e781ce883",
@@ -226,7 +677,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "f267252b-e33c-4c63-894d-f5653ec58fa7",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-07-30T11:30:00.000Z",
+          "endTime": "2027-07-30T12:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "9cdb9f26-47a2-4a1b-ae0d-a09f28816583",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-07-30T15:00:00.000Z",
+          "endTime": "2027-07-30T16:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "3ae11993-95d7-4fd9-ac23-5438c33a0551",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-07-31T10:30:00.000Z",
+          "endTime": "2027-07-31T11:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "f7dc620e-a6e5-4d7d-9edb-4755d12f4fb0",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-07-31T14:00:00.000Z",
+          "endTime": "2027-07-31T15:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "9072535f-f11a-4854-ad71-c11e41531125",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-08-01T13:00:00.000Z",
+          "endTime": "2027-08-01T15:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "cc3b0164-fe04-4424-8eab-f11e523e558e",
@@ -245,7 +737,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "a177e7ea-b022-4cce-95ed-8ddf3d037814",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-07-23T11:30:00.000Z",
+          "endTime": "2027-07-23T12:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "cf594b20-3564-43b0-8914-895ab3fdb005",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-07-23T15:00:00.000Z",
+          "endTime": "2027-07-23T16:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "0d5f0a00-1d29-4ee6-8ce2-d40916067674",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-07-24T10:30:00.000Z",
+          "endTime": "2027-07-24T11:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "f9e03f73-617e-483d-9064-f54f423685b4",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-07-24T14:00:00.000Z",
+          "endTime": "2027-07-24T15:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "190ba4bb-8bb2-4a81-ab47-a2ab134a89c9",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-07-25T13:00:00.000Z",
+          "endTime": "2027-07-25T15:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "e961df19-7e28-4687-a8c9-e3326da24e1a",
@@ -264,7 +797,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "4db734a0-1786-4c30-8b81-55eb8914dc8d",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-07-09T11:30:00.000Z",
+          "endTime": "2027-07-09T12:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "f81cdfb3-d734-49d0-84fe-2ab436203d0b",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-07-09T15:00:00.000Z",
+          "endTime": "2027-07-09T16:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "fee5bf5e-7b10-4d27-95c3-830736a4111e",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-07-10T10:30:00.000Z",
+          "endTime": "2027-07-10T11:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "3f4cbf5a-a632-4abb-8051-9f1ea8d6ebcf",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-07-10T14:00:00.000Z",
+          "endTime": "2027-07-10T15:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "9c4e26a3-3a51-4d9f-bab5-61d55de1034e",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-07-11T13:00:00.000Z",
+          "endTime": "2027-07-11T15:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "7266d458-711a-4934-9c09-c2c5bb2c29ab",
@@ -283,7 +857,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "99fbbc1a-72c4-4a3b-99b5-5b9cc2d0e36e",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-07-02T11:30:00.000Z",
+          "endTime": "2027-07-02T12:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "f436779b-ac72-4fe3-8401-3fad9c5ee474",
+          "name": "Sprint Q",
+          "type": "sprint_qualifying",
+          "startTime": "2027-07-02T15:30:00.000Z",
+          "endTime": "2027-07-02T16:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "2dabcf2c-f05c-4c27-aa55-983aae914820",
+          "name": "Sprint",
+          "type": "sprint",
+          "startTime": "2027-07-03T11:00:00.000Z",
+          "endTime": "2027-07-03T11:44:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "465006a1-e127-4733-ad48-8c00f3ed9f24",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-07-03T15:00:00.000Z",
+          "endTime": "2027-07-03T16:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "a633abc6-0c6a-4362-8d93-132a2f6f97d4",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-07-04T14:00:00.000Z",
+          "endTime": "2027-07-04T16:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "72057ff0-7049-4c6d-97cc-732dcf9b1939",
@@ -302,7 +917,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "a549624f-a706-4168-a077-978599ba6be7",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-06-18T12:30:00.000Z",
+          "endTime": "2027-06-18T13:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "dff6f2f2-83a5-4a5b-b1a2-003ec498bb35",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-06-18T16:00:00.000Z",
+          "endTime": "2027-06-18T17:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "29136c8f-8636-45ef-a90b-f450e5882205",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-06-19T11:30:00.000Z",
+          "endTime": "2027-06-19T12:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "e0752afc-3f86-4494-82dc-b5b1f3671a76",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-06-19T15:00:00.000Z",
+          "endTime": "2027-06-19T16:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "d49caa8d-7e99-4922-9bf5-c7601e861404",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-06-20T14:00:00.000Z",
+          "endTime": "2027-06-20T16:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "461ed1c0-2fda-4d4d-bd37-a505119a4a21",
@@ -321,7 +977,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "0b5a255a-725f-4784-b1cc-fee25538df44",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-06-04T10:30:00.000Z",
+          "endTime": "2027-06-04T11:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "5599542a-7b4c-44c1-a6d2-5a4088c5a04c",
+          "name": "Sprint Q",
+          "type": "sprint_qualifying",
+          "startTime": "2027-06-04T14:30:00.000Z",
+          "endTime": "2027-06-04T15:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "8966dd8e-5965-4fba-aa03-489c6fca6c6b",
+          "name": "Sprint",
+          "type": "sprint",
+          "startTime": "2027-06-05T10:00:00.000Z",
+          "endTime": "2027-06-05T10:44:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "847e212b-3940-4651-a974-c5d3a3abcb3c",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-06-05T14:00:00.000Z",
+          "endTime": "2027-06-05T15:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "da5bfbc6-ff92-4bd5-bc19-a5495186b56a",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-06-06T13:00:00.000Z",
+          "endTime": "2027-06-06T15:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "0aaa06d5-f2a4-422d-82db-d4ec4aeecbad",
@@ -340,7 +1037,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "a27f701b-e0a3-4a83-87fb-892235a14d45",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-05-21T16:30:00.000Z",
+          "endTime": "2027-05-21T17:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "dbf4c85e-4d61-4992-836c-cda94fecaf4b",
+          "name": "Sprint Q",
+          "type": "sprint_qualifying",
+          "startTime": "2027-05-21T20:30:00.000Z",
+          "endTime": "2027-05-21T21:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "c15c7334-5585-413b-88a3-309567084265",
+          "name": "Sprint",
+          "type": "sprint",
+          "startTime": "2027-05-22T16:00:00.000Z",
+          "endTime": "2027-05-22T16:44:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "584ecf30-83e4-4d47-85b1-99e74f02b5ab",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-05-22T20:00:00.000Z",
+          "endTime": "2027-05-22T21:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "70270473-910b-4173-af35-55002db58f76",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-05-23T19:00:00.000Z",
+          "endTime": "2027-05-23T21:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "dcb57878-d92c-4243-9bfc-a6116eefb686",
@@ -359,7 +1097,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "4100e9e9-93a0-4c57-8953-53e0520ce931",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-04-30T17:30:00.000Z",
+          "endTime": "2027-04-30T18:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "8909817c-a366-46f3-a77b-6ce3f4c8328c",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-04-30T21:00:00.000Z",
+          "endTime": "2027-04-30T22:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "95127848-12dc-4519-9743-6f78a8277d23",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-05-01T16:30:00.000Z",
+          "endTime": "2027-05-01T17:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "1573350a-0e96-449d-9a15-2c93e642022f",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-05-01T20:00:00.000Z",
+          "endTime": "2027-05-01T21:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "6f54a477-4cef-4a7f-b261-d138a2ed1572",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-05-02T20:00:00.000Z",
+          "endTime": "2027-05-02T22:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     },
     {
       "id": "f314bacc-3fc8-48b1-a164-a3ff68ceb123",
@@ -378,7 +1157,48 @@
         }
       },
       "sportId": "formula-1",
-      "schedule": []
+      "schedule": [
+        {
+          "id": "009c61e3-de99-47f2-ae21-333cd7733b2f",
+          "name": "FP1",
+          "type": "practice",
+          "startTime": "2027-04-16T05:30:00.000Z",
+          "endTime": "2027-04-16T06:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "e4ddcbcb-3c8e-4a8c-a1e9-de4a9f4da495",
+          "name": "FP2",
+          "type": "practice",
+          "startTime": "2027-04-16T09:00:00.000Z",
+          "endTime": "2027-04-16T10:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "e7565404-257f-40a9-b330-1b6db79a0e57",
+          "name": "FP3",
+          "type": "practice",
+          "startTime": "2027-04-17T04:30:00.000Z",
+          "endTime": "2027-04-17T05:30:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "8de890d0-18ce-44df-bc0a-7bb1c522245b",
+          "name": "Qualifying",
+          "type": "qualifying",
+          "startTime": "2027-04-17T08:00:00.000Z",
+          "endTime": "2027-04-17T09:00:00.000Z",
+          "status": "scheduled"
+        },
+        {
+          "id": "ce1217c3-fb2a-432b-bd46-61a4ed5657ce",
+          "name": "Race",
+          "type": "race",
+          "startTime": "2027-04-18T07:00:00.000Z",
+          "endTime": "2027-04-18T09:00:00.000Z",
+          "status": "scheduled"
+        }
+      ]
     }
   ],
   "meta": {
